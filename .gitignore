@@ -1,0 +1,36 @@
+# Generated build outputs (Python source is the single source of truth)
+# Note: *.stl / *.step are not globally ignored so lightweight public references in parts/*/ref/ can be tracked
+**/dist/
+build/
+out/
+
+# Private local assets (NEVER commit company logos, branded slicer plates, proprietary STLs, or old archives)
+private/
+
+# Slicer / print outputs and CAD backups
+*.gcode
+*.bgcode
+*.FCStd1
+*.FCBak
+*.bak
+*.tmp
+
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Editors and OS metadata
+.vscode/
+.idea/
+*.log
+Thumbs.db
+desktop.ini
+.DS_Store
